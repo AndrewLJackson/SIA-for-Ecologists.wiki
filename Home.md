@@ -20,5 +20,7 @@ There are many software for analysiing stable isotope data for ecology. Check th
 + Twitter
     + [Andrew Jackson](http://www.twitter.com/yodacomplex)
     + [Andrew Parnell](http://www.twitter.com/parnellstats)
++ [IsoGeochem Wiki](https://isogeochem.wikispaces.com/) - An E-mail Discussion List and Reference Web Site
+for Stable Isotope Geochemistry (and includes a healthy contribution by ecologists)
 
 Create some pages and **_get writing_**!
