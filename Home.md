@@ -1,4 +1,4 @@
-#Welcome to the SIA-for-Ecologists wiki!
+#Welcome to the SIA for Ecologists wiki!
 
 A repository for hosting wikis and other documentation and resources for Stable Isotope Analysis aimed at Ecologists and related disciplines. Please be careful when hosting data or research papers that you are aware of the associated publishing licences.
 
