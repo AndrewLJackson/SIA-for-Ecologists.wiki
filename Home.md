@@ -22,5 +22,9 @@ There are many software for analysiing stable isotope data for ecology. Check th
     + [Andrew Parnell](http://www.twitter.com/parnellstats)
 + [IsoGeochem Wiki](https://isogeochem.wikispaces.com/) - An E-mail Discussion List and Reference Web Site
 for Stable Isotope Geochemistry (and includes a healthy contribution by ecologists)
++ The Stable Isotope Ecology [Facebook page](https://www.facebook.com/groups/stableisotopes/)
+
+## Conferences
++ The [IsoEcol conference](http://isoecol.com) homepage - A very friendly 2 yearly international meeting where everyone gets together to talk isotope ecology. Next one (April 2016) is in [Japan](http://isoecol.com/2016/)! 
 
 Create some pages and **_get writing_**!
