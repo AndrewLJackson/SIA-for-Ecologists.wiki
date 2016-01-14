@@ -1,0 +1,7 @@
+When using [SIBER](https://github.com/AndrewLJackson/SIBER) or similar tools to quantify and compare dispersion (variation) in isotope *d*-space between groups from different locations or time-points, complications can arise if the underlying inputs to the system are wider or narrower in the primary producers (or in the environmental sources). This issue was discussed in detail in the following papers. The issue remains somewhat unresolved though, and while there are some options, there is no single solution for all situations.
+
++ The original paper: Layman, C.A., Arrington, D.A., Montana, C.G. & Post, D.M. 2007. Can stable isotope ratios provide for community-wide measures of trophic structure? [doi]()
++ The associated comment: Hoeinghuas and Zeug, 2008. Can stable isotope ratios provide for community-wide measures of trophic structure? Comment. [doi](http://dx.doi.org/10.1890/08-0167.1)
++ The reply: Layman and Post. 2008. Can stable isotope ratios provide for community-wide measures of trophic structure? Reply. [doi](http://dx.doi.org/10.1890/08-0167.1)
+
+A method is provided by [Araujo et al](http://dx.doi.org/10.1007/s00442-007-0687-1) for creating a standardised derived metric that might work for some situations. This paper is also nice in that it also compares the isotope variation with gut-contents variation.
